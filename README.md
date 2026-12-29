@@ -98,7 +98,11 @@ Web Hunter detects supported package managers for the current OS:
 Some tools may not be available through every package manager or may require extra setup. Use `--dry-run` to inspect an installation command before it is executed.
 
 Linux package-manager installs may request sudo access. Windows package-manager installs may require a terminal with appropriate permissions.
-
+or use this command
+git clone https://github.com/hqnero/webhunter.git
+cd webhunter
+python3 install.py
+python3 -m webhunter
 ## Safety
 
 Only test systems you own or have permission to assess. Follow applicable laws and the terms of the target system.
